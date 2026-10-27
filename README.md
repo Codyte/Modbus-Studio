@@ -11,9 +11,9 @@ instaladores e as atualizações; o código-fonte é mantido em outro lugar.
 
 Baixe o instalador da última versão em [Releases](https://github.com/Codyte/Modbus-Studio/releases/latest):
 
-- Windows: `modbus-studio-<versão>-x64-setup.exe` (o app se atualiza sozinho)
-- macOS: `.dmg` (o app avisa quando há versão nova)
-- Linux: `.AppImage` ou `.deb` (o app avisa quando há versão nova)
+- Windows: `modbus-studio-<versão>-x64-setup.exe`
+- macOS: `.dmg`
+- Linux: `.AppImage` ou `.deb`
 
 ## Verificar o download
 
