@@ -12,7 +12,7 @@
   <a href="https://startautomation.com.br/en/modbus-studio/"><img src="https://img.shields.io/badge/Version-v1.7.0-006f98?style=flat-square" alt="Version v1.7.0" /></a>
   <a href="https://startautomation.com.br/en/modbus-studio/#download"><img src="https://img.shields.io/badge/Platform-Windows%20x64-1f2937?style=flat-square" alt="Windows x64" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
-  <a href="https://startautomation.com.br/en/modbus-studio/#walkthroughs"><img src="https://img.shields.io/badge/Walkthroughs-8%20Video%20Guides-0284c7?style=flat-square" alt="8 Video Guides" /></a>
+  <a href="https://startautomation.com.br/en/modbus-studio/#walkthroughs"><img src="https://img.shields.io/badge/Walkthroughs-9%20Video%20Guides-0284c7?style=flat-square" alt="9 Video Guides" /></a>
 </p>
 
 <p align="center">
@@ -62,7 +62,7 @@ When Windows SmartScreen prompts, click **More info** → **Run anyway**.
 
 ## Walkthrough Video Guides
 
-Watch all 8 zero-to-hero workflows on the product page: **[EN Walkthroughs](https://startautomation.com.br/en/modbus-studio/#walkthroughs)** · **[Vídeos em Português](https://startautomation.com.br/modbus-studio/#walkthroughs)**
+Watch all 9 zero-to-hero workflows on the product page: **[EN Walkthroughs](https://startautomation.com.br/en/modbus-studio/#walkthroughs)** · **[Vídeos em Português](https://startautomation.com.br/modbus-studio/#walkthroughs)**
 
 | # | Episode | What it covers |
 | --- | --- | --- |
@@ -74,6 +74,7 @@ Watch all 8 zero-to-hero workflows on the product page: **[EN Walkthroughs](http
 | 06 | **Trend & Report** | Pin up to 8 signals to the live Trend chart, flag limit alarms, compare before/after Snapshots, and export a Commissioning Report. |
 | 07 | **OPC DA/UA & Gateway** | Browse OPC DA (Windows COM x86) and OPC UA nodes lazily, watch tags with Safe Write, and mirror live values via the OPC → Modbus Gateway. |
 | 08 | **Local API & MCP** | Enable the `127.0.0.1` Local API with Bearer auth and connect AI agents over MCP (`stdio` / HTTP) with Read-Only default + Safe Write. |
+| 09 | **Complete Field E2E** | Full continuous workflow from zero: Local API & MCP, Server simulator, Client & tools, Discovery, IP Scanner, and OPC DA/UA Gateway. |
 
 ## License & Ecosystem
 
