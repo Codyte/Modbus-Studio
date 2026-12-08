@@ -1,42 +1,82 @@
 <p align="center">
-  <img src="./resources/icon.png" alt="Modbus Studio" width="180" />
+  <img src="./resources/icon.png" alt="Modbus Studio" width="160" />
 </p>
 
 <h1 align="center">Modbus Studio</h1>
 
-Modbus TCP e RTU, cliente e servidor, em uma janela. Este repositório publica apenas os
-instaladores e as atualizações; o código-fonte é mantido em outro lugar.
+<p align="center">
+  <strong>Modbus TCP, RTU &amp; RTU-over-TCP client, multi-unit simulator, field scanner, trend diagnostics, and OPC DA/UA gateway in one local Windows workbench.</strong>
+</p>
 
-## Download
+<p align="center">
+  <a href="https://startautomation.com.br/en/modbus-studio/"><img src="https://img.shields.io/badge/Version-v1.7.0-006f98?style=flat-square" alt="Version v1.7.0" /></a>
+  <a href="https://startautomation.com.br/en/modbus-studio/#download"><img src="https://img.shields.io/badge/Platform-Windows%20x64-1f2937?style=flat-square" alt="Windows x64" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
+  <a href="https://startautomation.com.br/en/modbus-studio/#walkthroughs"><img src="https://img.shields.io/badge/Walkthroughs-8%20Video%20Guides-0284c7?style=flat-square" alt="8 Video Guides" /></a>
+</p>
 
-Baixe o instalador da última versão em [Releases](https://github.com/Codyte/Modbus-Studio/releases/latest):
+<p align="center">
+  <a href="https://startautomation.com.br/en/modbus-studio/"><strong>Official Product Page (English)</strong></a> ·
+  <a href="https://startautomation.com.br/modbus-studio/"><strong>Página Oficial (Português)</strong></a> ·
+  <a href="https://startautomation.com.br/en/modbus-studio/#walkthroughs"><strong>Walkthrough Videos</strong></a> ·
+  <a href="https://github.com/Codyte/Modbus-Studio/releases/latest"><strong>GitHub Releases</strong></a>
+</p>
 
-- Windows: `modbus-studio-<versão>-x64-setup.exe`
-- macOS: `.dmg`
-- Linux: `.AppImage` ou `.deb`
+---
 
-## Verificar o download
+**100% Free, Local-First & MIT Open-Source** — no sign-up, no cloud dependency, and no telemetry.  
+This repository publishes official installers and releases; the application source is maintained separately.
 
-Os instaladores **não são assinados**: não há certificado de assinatura de código. Confira a
-integridade com o arquivo `SHA256SUMS` da mesma release:
+## Download (v1.7.0)
 
-```bash
-sha256sum -c --ignore-missing SHA256SUMS          # Linux
-shasum -a 256 -c --ignore-missing SHA256SUMS      # macOS
-```
+| Artifact | Platform | Link |
+| --- | --- | --- |
+| **Windows Installer** | Windows 10 / 11 (x64) | [`modbus-studio-1.7.0-x64-setup.exe`](https://startautomation.com.br/modbus-studio/downloads/modbus-studio-1.7.0-x64-setup.exe) |
+| **Checksums** | SHA-256 | [`SHA256SUMS`](https://startautomation.com.br/modbus-studio/downloads/SHA256SUMS) |
+| **All Releases** | GitHub | [Latest Release](https://github.com/Codyte/Modbus-Studio/releases/latest) · [Release History](https://github.com/Codyte/Modbus-Studio/releases) |
+
+- **Expected SHA-256 (`modbus-studio-1.7.0-x64-setup.exe`):**  
+  `9e6d7ab49737b7e4dc24594e800c47e6263a4b2f9aca2c7c795f709f936bf3e8`
+- **Auto-Updates:** Installed Windows builds check the official START HTTPS feed (`https://startautomation.com.br/modbus-studio/downloads/latest.yml`) with no embedded tokens and display an update indicator on the Home screen when a new version is ready.
+
+### Verify Integrity & SmartScreen
+
+The public installer is currently **unsigned** (no commercial Authenticode code-signing certificate yet). Verify the SHA-256 hash in PowerShell before running:
 
 ```powershell
-(Get-FileHash .\<instalador>.exe -Algorithm SHA256).Hash   # compare com a linha do SHA256SUMS
+(Get-FileHash .\modbus-studio-1.7.0-x64-setup.exe -Algorithm SHA256).Hash
 ```
 
-Avisos esperados por falta de assinatura:
+Compare the output with `9e6d7ab49737b7e4dc24594e800c47e6263a4b2f9aca2c7c795f709f936bf3e8` or the official [`SHA256SUMS`](https://startautomation.com.br/modbus-studio/downloads/SHA256SUMS) file.  
+When Windows SmartScreen prompts, click **More info** → **Run anyway**.
 
-- Windows SmartScreen: **Mais informações**, depois **Executar assim mesmo**.
-- macOS Gatekeeper: em **Ajustes do Sistema > Privacidade e Segurança**, use **Abrir Mesmo Assim**,
-  ou rode `xattr -d com.apple.quarantine <app>`.
+## Highlights in v1.7.0
 
-O Electron 43 requer macOS 12 ou mais recente.
+- **Modbus TCP, RTU & RTU-over-TCP Client & Server:** Run up to 16 concurrent client device tabs alongside Multi-Unit servers (Unit IDs `0–255`), sine/ramp/clock generators, an interactive Bitmap panel, Excel/CSV paste (`Ctrl+V`), and Exception `02` toggling for empty addresses.
+- **Split View & Safe Field Operations:** Place Client and Server side by side over `127.0.0.1` to validate register maps before going on-site, backed by 1.5 s Value Flash, Connection Health metrics, 5-minute **Safe Write** arming, and a filterable TX/RX frame log.
+- **Full Data Decoding & Spreadsheet Grid:** Decode `int16/32/64`, `uint16/32/64`, `float`, `double`, UTF-8, Bitmap, Unix, and IEC 870-5 timestamps with per-register `ABCD`/`CDAB`/`BADC`/`DCBA` word order, unified All-Types view, Fill Handle, `Ctrl+G`/`Ctrl+F`, 100-step Undo/Redo, engineering units, and min/max limits.
+- **Network/Unit Scanner & Industrial Device Profiles:** Sweep IPv4 ranges, serial COM ports, and Unit IDs (`1–247`) with tunable timeouts, query FC43 device identity, inspect traffic with Passive Monitor, and apply 6 shipped profiles (WEG CFW500/700, Schneider iEM3000, Siemens SINAMICS V20/G120, ABB ACS580/880, SunSpec, Eastron SDM630) or save your own portable `.mbsproj.json` projects.
+- **Watchlist, Live Trend, Snapshot Compare & Commissioning Report:** Pin up to 8 signals to a 600-sample live Trend chart with out-of-range limit flagging and CSV export, compare up to 20 named before/after Snapshots, and export a Commissioning Report including full write history.
+- **OPC DA (COM x86) & OPC UA Workspace + OPC → Modbus Gateway:** Browse local Windows OPC DA COM servers and cross-platform OPC UA endpoints in one unified workspace, monitor tags in a watchlist with Safe Write, and bridge live OPC values directly into built-in Modbus server registers.
+- **Loopback Local API & MCP Bridge for AI Agents:** Opt-in local API on `127.0.0.1` (256-bit Bearer token) and zero-dependency MCP server (`stdio` and Streamable HTTP `/mcp`) for AI coding/engineering agents — **Read-Only by default**, with UI Safe Write gating any write.
 
-## Licença
+## Walkthrough Video Guides
 
-Contém código sob licença MIT; veja [LICENSE](LICENSE).
+Watch all 8 zero-to-hero workflows on the product page: **[EN Walkthroughs](https://startautomation.com.br/en/modbus-studio/#walkthroughs)** · **[Vídeos em Português](https://startautomation.com.br/modbus-studio/#walkthroughs)**
+
+| # | Episode | What it covers |
+| --- | --- | --- |
+| 01 | **Server Quickstart** | Launch a Modbus TCP Server on port 502 with Coils, DI, HR & IR, sine/ramp generators, and inline cell editing. |
+| 02 | **Multi-Unit & Excel** | Run multiple Unit IDs (`0–255`), toggle bits in the Bitmap panel, paste from Excel/CSV (`Ctrl+V`), enable Exception 02, and run serial RTU servers. |
+| 03 | **Client & Split View** | Connect TCP/RTU/RTU-over-TCP clients side by side with the server over `127.0.0.1`, Value Flash, Connection Health, 5-min Safe Write, and TX/RX log. |
+| 04 | **Types & Grid** | Decode 16/32/64-bit types and timestamps with per-register endianness, All-Types view, Fill Handle, `Ctrl+G`/`Ctrl+F`, Undo/Redo, units, and min/max limits. |
+| 05 | **Discovery & Profiles** | Sweep IPv4 ranges, serial ports, and Unit IDs (`1–247`), read FC43 identity, and apply 6 shipped VFD/meter profiles in one click. |
+| 06 | **Trend & Report** | Pin up to 8 signals to the live Trend chart, flag limit alarms, compare before/after Snapshots, and export a Commissioning Report. |
+| 07 | **OPC DA/UA & Gateway** | Browse OPC DA (Windows COM x86) and OPC UA nodes lazily, watch tags with Safe Write, and mirror live values via the OPC → Modbus Gateway. |
+| 08 | **Local API & MCP** | Enable the `127.0.0.1` Local API with Bearer auth and connect AI agents over MCP (`stdio` / HTTP) with Read-Only default + Safe Write. |
+
+## License & Ecosystem
+
+Modbus Studio is 100% free and distributed under the **MIT License** — see [LICENSE](LICENSE). Based on the open-source [Modbux](https://github.com/ploxc/modbux) project by Jens De Ketelaere and maintained for industrial commissioning workflows by START Automação Industrial.
+
+Automating PLC, HMI, CAD, or BIM engineering workflows with AI agents as well? Explore [START's engineering CLIs](https://startautomation.com.br/produtos/).
