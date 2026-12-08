@@ -62,19 +62,26 @@ When Windows SmartScreen prompts, click **More info** → **Run anyway**.
 
 ## Walkthrough Video Guides
 
-Watch all 9 zero-to-hero workflows on the product page: **[EN Walkthroughs](https://startautomation.com.br/en/modbus-studio/#walkthroughs)** · **[Vídeos em Português](https://startautomation.com.br/modbus-studio/#walkthroughs)**
+Watch the **35 s Feature Tour** and all **9 zero-to-hero workflows** on the product page (**[EN Walkthroughs](https://startautomation.com.br/en/modbus-studio/#walkthroughs)** · **[Vídeos em Português](https://startautomation.com.br/modbus-studio/#walkthroughs)**) or open each MP4 directly:
 
-| # | Episode | What it covers |
-| --- | --- | --- |
-| 01 | **Server Quickstart** | Launch a Modbus TCP Server on port 502 with Coils, DI, HR & IR, sine/ramp generators, and inline cell editing. |
-| 02 | **Multi-Unit & Excel** | Run multiple Unit IDs (`0–255`), toggle bits in the Bitmap panel, paste from Excel/CSV (`Ctrl+V`), enable Exception 02, and run serial RTU servers. |
-| 03 | **Client & Split View** | Connect TCP/RTU/RTU-over-TCP clients side by side with the server over `127.0.0.1`, Value Flash, Connection Health, 5-min Safe Write, and TX/RX log. |
-| 04 | **Types & Grid** | Decode 16/32/64-bit types and timestamps with per-register endianness, All-Types view, Fill Handle, `Ctrl+G`/`Ctrl+F`, Undo/Redo, units, and min/max limits. |
-| 05 | **Discovery & Profiles** | Sweep IPv4 ranges, serial ports, and Unit IDs (`1–247`), read FC43 identity, and apply 6 shipped VFD/meter profiles in one click. |
-| 06 | **Trend & Report** | Pin up to 8 signals to the live Trend chart, flag limit alarms, compare before/after Snapshots, and export a Commissioning Report. |
-| 07 | **OPC DA/UA & Gateway** | Browse OPC DA (Windows COM x86) and OPC UA nodes lazily, watch tags with Safe Write, and mirror live values via the OPC → Modbus Gateway. |
-| 08 | **Local API & MCP** | Enable the `127.0.0.1` Local API with Bearer auth and connect AI agents over MCP (`stdio` / HTTP) with Read-Only default + Safe Write. |
-| 09 | **Complete Field E2E** | Full continuous workflow from zero: Local API & MCP, Server simulator, Client & tools, Discovery, IP Scanner, and OPC DA/UA Gateway. |
+<p align="center">
+  <a href="https://startautomation.com.br/modbus-studio/downloads/media/ep00-overview.mp4">
+    <img src="https://startautomation.com.br/modbus-studio/downloads/media/ep00-overview-poster.png" alt="Modbus Studio Feature Tour (35s)" width="760" />
+  </a>
+</p>
+
+| # | Episode | Duration | Video | What it covers |
+| --- | --- | --- | --- | --- |
+| 00 | **Feature Tour** | 35 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep00-overview.mp4) | Fast highlight tour across Server, Client, Discovery, Trends, OPC DA/UA & Local MCP. |
+| 01 | **Server Quickstart** | 33 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep01-server-quickstart.mp4) | Launch a Modbus TCP Server on port 502 with Coils, DI, HR & IR, live FLOAT generators, and station naming. |
+| 02 | **Multi-Unit & Excel** | 24 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep02-server-advanced.mp4) | Inline value edits, Unit IDs (`0–255`), Bitmap bit toggles, Excel/CSV paste (`Ctrl+V`), JSON save, and RTU serial mode. |
+| 03 | **Client & Safe Write** | 26 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep03-client-splitview.mp4) | Connect TCP client to `127.0.0.1:502`, live polling with Value Flash, Connection Health, Safe Write arming, and TX/RX log. |
+| 04 | **Types & Grid** | 20 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep04-client-grid-types.mp4) | Paste register maps with units & min/max limits, per-register endianness (`CDAB`), Fill Handle, `Ctrl+Z`/`Ctrl+F`, and All-Types view. |
+| 05 | **Discovery & Profiles** | 22 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep05-discovery-profiles.mp4) | Register scan, Unit ID sweep (`1–247`), FC43 device identity, 1-click profile apply, and localhost IP Scanner. |
+| 06 | **Trend & Report** | 28 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep06-watchlist-trend-report.mp4) | Pin signals to the live Trend chart, flag limit alarms, compare before/after Snapshots, and export HTML Commissioning Report. |
+| 07 | **OPC DA/UA & Gateway** | 21 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep07-opc-da-ua-gateway.mp4) | Browse OPC DA (Windows COM x86) and OPC UA nodes lazily, watch tags with Safe Write, and mirror live values via the OPC → Modbus Gateway. |
+| 08 | **Local API & MCP** | 14 s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep08-local-api-mcp.mp4) | Enable the `127.0.0.1` Local API with 256-bit Bearer auth and connect AI agents over MCP (`stdio` / HTTP) with Read-Only default + Safe Write. |
+| 09 | **Complete Field E2E** | 2m 42s | [Watch MP4](https://startautomation.com.br/modbus-studio/downloads/media/ep09-field-e2e-complete.mp4) | Full continuous workflow from zero (1440×900): Local API & MCP → Server simulator → Home → Client & all tools → IP Scanner → OPC DA/UA Gateway. |
 
 ## License & Ecosystem
 
