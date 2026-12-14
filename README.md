@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://startautomation.com.br/en/modbus-studio/"><img src="https://img.shields.io/badge/Version-v1.7.0-006f98?style=flat-square" alt="Version v1.7.0" /></a>
+  <a href="https://startautomation.com.br/en/modbus-studio/"><img src="https://img.shields.io/badge/Version-v1.8.0-006f98?style=flat-square" alt="Version v1.8.0" /></a>
   <a href="https://startautomation.com.br/en/modbus-studio/#download"><img src="https://img.shields.io/badge/Platform-Windows%20x64-1f2937?style=flat-square" alt="Windows x64" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-16a34a?style=flat-square" alt="MIT License" /></a>
   <a href="https://startautomation.com.br/en/modbus-studio/#walkthroughs"><img src="https://img.shields.io/badge/Walkthroughs-9%20Video%20Guides-0284c7?style=flat-square" alt="9 Video Guides" /></a>
@@ -27,16 +27,16 @@
 **100% Free, Local-First & MIT Open-Source** — no sign-up, no cloud dependency, and no telemetry.  
 This repository publishes official installers and releases; the application source is maintained separately.
 
-## Download (v1.7.0)
+## Download (v1.8.0)
 
 | Artifact | Platform | Link |
 | --- | --- | --- |
-| **Windows Installer** | Windows 10 / 11 (x64) | [`modbus-studio-1.7.0-x64-setup.exe`](https://startautomation.com.br/modbus-studio/downloads/modbus-studio-1.7.0-x64-setup.exe) |
+| **Windows Installer** | Windows 10 / 11 (x64) | [`modbus-studio-1.8.0-x64-setup.exe`](https://startautomation.com.br/modbus-studio/downloads/modbus-studio-1.8.0-x64-setup.exe) |
 | **Checksums** | SHA-256 | [`SHA256SUMS`](https://startautomation.com.br/modbus-studio/downloads/SHA256SUMS) |
 | **All Releases** | GitHub | [Latest Release](https://github.com/Codyte/Modbus-Studio/releases/latest) · [Release History](https://github.com/Codyte/Modbus-Studio/releases) |
 
-- **Expected SHA-256 (`modbus-studio-1.7.0-x64-setup.exe`):**  
-  `9e6d7ab49737b7e4dc24594e800c47e6263a4b2f9aca2c7c795f709f936bf3e8`
+- **Expected SHA-256 (`modbus-studio-1.8.0-x64-setup.exe`):**  
+  `deab1a8da3a3f39b6de7f3b4378447e86b93bec5eb7840d211b3659407fc7e6b`
 - **Auto-Updates:** Installed Windows builds check the official START HTTPS feed (`https://startautomation.com.br/modbus-studio/downloads/latest.yml`) with no embedded tokens and display an update indicator on the Home screen when a new version is ready.
 
 ### Verify Integrity & SmartScreen
@@ -44,13 +44,15 @@ This repository publishes official installers and releases; the application sour
 The public installer is currently **unsigned** (no commercial Authenticode code-signing certificate yet). Verify the SHA-256 hash in PowerShell before running:
 
 ```powershell
-(Get-FileHash .\modbus-studio-1.7.0-x64-setup.exe -Algorithm SHA256).Hash
+(Get-FileHash .\modbus-studio-1.8.0-x64-setup.exe -Algorithm SHA256).Hash
 ```
 
-Compare the output with `9e6d7ab49737b7e4dc24594e800c47e6263a4b2f9aca2c7c795f709f936bf3e8` or the official [`SHA256SUMS`](https://startautomation.com.br/modbus-studio/downloads/SHA256SUMS) file.  
+Compare the output with `deab1a8da3a3f39b6de7f3b4378447e86b93bec5eb7840d211b3659407fc7e6b` or the official [`SHA256SUMS`](https://startautomation.com.br/modbus-studio/downloads/SHA256SUMS) file.  
 When Windows SmartScreen prompts, click **More info** → **Run anyway**.
 
-## Highlights in v1.7.0
+## Highlights in v1.8.0
+
+- **New in v1.8.0 — Smart IP Scanner, Deterministic Server Scenarios, RTU Timing & Binary Hardening:** Physical LAN NIC ranking with `.1–.254` defaults and automatic end-IP completion; deterministic server scenario JSON (`sine`/`ramp`/`random` generators + `responseRules`) via UI, IPC, and Local API/MCP; RTU timing metrics (`interFrameGapMs`, T3.5 violations, retries, timeouts) in the UI and `get_connection_health`; plus V8 bytecode (`.jsc`), Electron Fuses, and hardened `OpcDaBridge` sidecar.
 
 - **Modbus TCP, RTU & RTU-over-TCP Client & Server:** Run up to 16 concurrent client device tabs alongside Multi-Unit servers (Unit IDs `0–255`), sine/ramp/clock generators, an interactive Bitmap panel, Excel/CSV paste (`Ctrl+V`), and Exception `02` toggling for empty addresses.
 - **Split View & Safe Field Operations:** Place Client and Server side by side over `127.0.0.1` to validate register maps before going on-site, backed by 1.5 s Value Flash, Connection Health metrics, 5-minute **Safe Write** arming, and a filterable TX/RX frame log.
