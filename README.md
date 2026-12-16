@@ -89,4 +89,4 @@ Watch the **35 s Feature Tour** and all **9 zero-to-hero workflows** on the prod
 
 Modbus Studio is 100% free and distributed under the **MIT License** — see [LICENSE](LICENSE). Based on the open-source [Modbux](https://github.com/ploxc/modbux) project by Jens De Ketelaere and maintained for industrial commissioning workflows by START Automação Industrial.
 
-Automating PLC, HMI, CAD, or BIM engineering workflows with AI agents as well? Explore [START's engineering CLIs](https://startautomation.com.br/produtos/).
+Automating PLC, HMI, CAD, or BIM engineering workflows with AI agents as well? Explore [START's engineering CLIs](https://startautomation.com.br/produtos/) and [awesome-plc-skills](https://github.com/Codyte/awesome-plc-skills) — a curated index of AI agent skills, deterministic CLIs, MCP bridges, and protocol gateways for PLC, HMI, and industrial automation engineering.
